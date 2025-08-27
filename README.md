@@ -16,3 +16,14 @@ Ready to run in production? Please [check our deployment guides](https://hexdocs
 * Docs: https://hexdocs.pm/phoenix
 * Forum: https://elixirforum.com/c/phoenix-forum
 * Source: https://github.com/phoenixframework/phoenix
+
+# Reproduce Instructions 
+1. start your server.
+2. go to /a. 
+3. disconnect and reconnect - wait for the recovery event to hit the server. 
+
+## Current Behavior
+Handle params (after recovering and push patching to /b) will reflect the new live action (b) while the client will not change its window location (remains /a).
+
+## Expected Behavior 
+Client window location reflects the url that I was push patching to.
